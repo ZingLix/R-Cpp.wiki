@@ -1,3 +1,5 @@
+# Loop
+
 You still can write `for` like the one in C++.
 
 ```
@@ -24,5 +26,15 @@ for (it : arr.iterator()){
 }
 for (i : arr.index()){
     //use index {0,1,2,...}
+}
+```
+
+# Branch
+`if` is just the same as the one you know in C++.
+
+```
+if(/*any condition*/)
+{
+    //do something
 }
 ```
