@@ -1,10 +1,11 @@
 You still can write `for` like the one in C++.
 
 ```
-for(int i=0;i<10;++i){
+for(int i=0; i < 10; ++i)    // implemented
+{ 
     //do something...
 }
-while(true){
+while(true){                 // unimplemented
     // ...
 }
 ```
@@ -12,6 +13,8 @@ while(true){
 And you can use foreach to make it easier. It's not necessary to point out the type explictly.
 
 ```
+// unimplemented
+
 for (&val : arr){
     //use the value in the arr to traverse
     //& means using it by reference, otherwise it will be copied 
