@@ -33,6 +33,7 @@ for (i : arr.index()){
 `if` is just the same as the one you know in C++.
 
 ```
+// implemented
 if(/*any condition*/)
 {
     //do something
